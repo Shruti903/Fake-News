@@ -4,3 +4,4 @@ scikit-learn
 nltk
 joblib
 plotly
+seaborn
